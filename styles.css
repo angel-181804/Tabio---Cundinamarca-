@@ -1,0 +1,67 @@
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 60px;                  
+  background: #6b2e2e;   /* rojo madera */
+  padding: 14px;
+  border-bottom: 3px solid #402020; /* borde oscuro tipo madera */
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #fceee0;          /* beige cálido */
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, serif;  /* tipografía más tradicional */
+  background: #fdf5f0;          /* fondo crema cálido */
+  color: #402020;               /* texto marrón oscuro */
+  line-height: 1.7;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+  background: #fff7f2;          /* fondo claro tipo papel antiguo */
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(64, 32, 32, 0.2); /* sombra suave */
+}
+
+h1 {
+  font-size: 42px;
+  text-align: center;
+  color: #7a2f2f;  /* rojo profundo */
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 26px;
+  border-left: 6px solid #a6452e;  /* rojizo ladrillo */
+  padding-left: 10px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #5c1f1f;
+}
+
+p {
+  font-size: 1.05rem;
+  margin: 0 1.5rem 1.5rem;
+  text-align: justify;
+  color: #402020;
+}
+
+img {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  border-radius: 6px;             /* bordes suaves */
+  box-shadow: 0 3px 8px rgba(64, 32, 32, 0.25); /* sombra tipo foto antigua */
+}
